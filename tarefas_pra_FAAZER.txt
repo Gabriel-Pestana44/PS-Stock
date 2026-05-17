@@ -1,0 +1,20 @@
+
+
+
+--------- Sprint 1 ------------
+
+✅ Criear projeto
+✅ Baixar dependencias
+✅ Mover SQL inicaial 
+✅ Testar
+
+--------- Sprint 2 ------------
+
+⬜ Terminar product_repository
+⬜ Criar expedition_repository
+⬜ Mover SQL
+⬜ Testar tudo
+
+--------- Sprint 3 ------------
+
+Em Breve ...
